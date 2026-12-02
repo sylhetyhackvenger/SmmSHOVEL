@@ -3,7 +3,7 @@
 
 # SmmSHOVEL
 
-### SMM Panel — Free-Service Edition
+### SMM Panel — SOCIAL MEDIA SERVICING ENGINE
 
 **Termux Terminal-native SMM control surface for Termux and beyond.**
 
