@@ -1,4 +1,4 @@
-![Banner 1](assets/1.png)
+![Banner 1](assets/file_0000000059348207b050f7557cca6789.png)
 <div align="center">
 
 # SmmSHOVEL
